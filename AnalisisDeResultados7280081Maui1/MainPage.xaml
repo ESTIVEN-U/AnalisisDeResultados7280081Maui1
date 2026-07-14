@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AnalisisDeResultados7280081Maui1.MainPage">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="25"
+            Spacing="20">
+
+            <Border
+                StrokeThickness="2"
+                Stroke="#2196F3"
+                StrokeShape="RoundRectangle 20"
+                Padding="20">
+
+                <VerticalStackLayout
+                    HorizontalOptions="Center"
+                    Spacing="15">
+
+                    <!-- FOTO -->
+                    <Image
+                        Source="aguiluz2.jpeg"
+                        WidthRequest="160"
+                        HeightRequest="160"
+                        Aspect="AspectFill"/>
+
+                    <Label
+                        Text="Mi Información Personal"
+                        FontSize="28"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center"/>
+
+                    <Label
+                        Text="👤 Nombre:"
+                        FontAttributes="Bold"/>
+
+                    <Label
+                        Text="Platero"/>
+
+                    <Label
+                        Text="🏠 Dirección:"
+                        FontAttributes="Bold"/>
+
+                    <Label
+                        Text="San Salvador, El Salvador"/>
+
+                    <Label
+                        Text="📞 Teléfono:"
+                        FontAttributes="Bold"/>
+
+                    <Label
+                        Text="7899-0831"/>
+
+                    <Label
+                        Text="✉ Correo:"
+                        FontAttributes="Bold"/>
+
+                    <Label
+                        Text="platero38@gmail.com"/>
+
+                </VerticalStackLayout>
+
+            </Border>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
